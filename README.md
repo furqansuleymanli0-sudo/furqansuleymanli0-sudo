@@ -6,10 +6,6 @@ I am a competitive programmer, olympiad medalist, and mathematics enthusiast fro
 
 ## 🏆 Key Achievements & Awards
 
-🎓 Education & Specialized Engineering Programs
-
-• 🏛️ Deneyap Technology Workshops (Deneyap Texnologiya Emalatxanaları) — Full-Scholarship Fellow. Selected through a highly competitive multi-stage examination process to study modern engineering, robotics, software systems, and emerging technologies.
-
 ### 📐 Mathematics & General Academics
 - 🥇 **American Mathematics Olympiad (AMO)** — 3x Gold Medalist. Top-tier global performance.
 - 🥇 **SASMO (Singapore and Asian Schools Math Olympiad)** — 4x Gold Medalist. Proven excellence in Asian-Pacific regional logic and math.
