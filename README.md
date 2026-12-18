@@ -13,7 +13,7 @@ I am a competitive programmer, olympiad medalist, and mathematics enthusiast fro
 - 🥈 **Kangaroo Math Competition** — 2x Silver Medalist. Advanced logical reasoning and problem-solving rank.
 
 ### 💻 Computer Science, Design & Competitive Programming
-- 🚀 **Codeforces "Specialist" Rank** — Achieved a peak rating of **1423** (Handle: [SONIC_1](https://codeforces.com/profile/SONIC_1)).
+- 🚀 **Codeforces "Specialist" Rank** — Achieved a peak rating of **1620** (Handle: [Deepan190703](https://codeforces.com/profile/Deepan190703)).
 - 🏆 **DesignerCUP '24** — 2nd Place Winner. Recognized for outstanding UI/UX and visual interface design concepts.
 - 🥇 **IOSTREAM IT Summer Camp** — Secured **1st Place** in the intensive software engineering hackathon.
 
@@ -31,5 +31,6 @@ I am a competitive programmer, olympiad medalist, and mathematics enthusiast fro
 - **YouTube Channel:** [@furqanae7](https://www.youtube.com/@furqanae7)
 - **Codeforces:** [SONIC_1](https://codeforces.com/profile/SONIC_1)
 - **Eolymp Platform:** [furqans](https://eolymp.com/az/users/furqans)
-- **Chess.com:** [fxrqanss](https://www.chess.com/member/fxrqanss)
+- **Vjudge Platform:** [FurqanSuleymanli](https://vjudge.net/user/FurqanSuleymanli)
+- **Chess.com:** [VGT-Furqaniss](https://www.chess.com/member/VGT-Furqaniss)
 - **📬 Email:** [furqansuleymanli0@gmail.com](mailto:furqansuleymanli0@gmail.com)
